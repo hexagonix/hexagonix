@@ -15,7 +15,7 @@ build, as well as errors found in the process.
 
 hx version: 15.6.0
 
-Build id: 20c7892e-bb25-4e53-b6a3-16c0cd8dac8b
+Build id: a9527738-ba3d-477d-9645-2dc8c939701c
 
 Information about the current build of Hexagonix:
  > Build type: Development build
@@ -24,28 +24,28 @@ Information about the current build of Hexagonix:
  > Release channel: Hylia
  > Out of box experience (OOBE) present (not included in development builds): false
  > Disk image location: hexagonix/hexagonix.img
- > Main system branch (git): Mineru-next
-   > Andromeda-Apps branch: Mineru-next
-   > Unix-Apps branch: Mineru-next
-   > HBoot branch: Mineru-next
+ > Main system branch (git): main
+   > Andromeda-Apps branch: main
+   > Unix-Apps branch: main
+   > HBoot branch: main
    > Saturno branch: main
-   > etc branch: Mineru-next
-   > man branch: Mineru-next
+   > etc branch: main
+   > man branch: main
    > Fonts branch: main
-   > Hexagon branch: Mineru-next
-   > libasm branch: Mineru-next
-   > hx/Scripts branch: Mineru-next
+   > Hexagon branch: main
+   > libasm branch: main
+   > hx/Scripts branch: main
  > Remote host: https://github.com/hexagonix
 
 Information about the current build environment:
- > Date and time of this report (build time): seg. 12 out 2026 13:58:48 -03
+ > Date and time of this report (build time): qua. 25 nov 2026 20:29:06 -03
  > User logged in: root
- > Operating system version: Linux 7.0.0-34-generic x86_64 desconhecido desconhecido
+ > Operating system version: Linux 7.0.0-44-generic x86_64 desconhecido desconhecido
  > fasm version: flat assembler  version 1.73.34
  > GNU bash version: GNU bash, versão 5.3.9(1)-release (x86_64-pc-linux-gnu)
- > qemu version: QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.2)
+ > qemu version: QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)
  > VirtualBox version: 7.2.6_Ubuntur172322
- > vscode version: 1.141.0
+ > vscode version: 1.147.0
 
  > Build flags:
    > HBoot build flags: SOUND_THEME=Hexagonix
@@ -100,7 +100,7 @@ Starting Hexagon builder mod version 0.4...
 Building the Hexagon kernel... {
 
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-5 passes, 48906 bytes.
+7 passes, 0.1 seconds, 54331 bytes.
 
 } Hexagon kernel built successfully.
 
@@ -112,71 +112,71 @@ Building Unix utilities... {
 
  > Building Unix utility adduser...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 4595 bytes.
+5 passes, 5456 bytes.
 
  > Building Unix utility arch...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1187 bytes.
+3 passes, 1293 bytes.
 
  > Building Unix utility cat...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1593 bytes.
+3 passes, 1695 bytes.
 
  > Building Unix utility clear...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1181 bytes.
+3 passes, 1299 bytes.
 
  > Building Unix utility clock...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1175 bytes.
+3 passes, 1276 bytes.
 
  > Building Unix utility cowsay...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2390 bytes.
+3 passes, 2423 bytes.
 
  > Building Unix utility cp...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-4 passes, 2208 bytes.
+3 passes, 2281 bytes.
 
  > Building Unix utility date...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1455 bytes.
+3 passes, 1517 bytes.
 
  > Building Unix utility deluser...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 3943 bytes.
+3 passes, 4191 bytes.
 
  > Building Unix utility dmesg...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1132 bytes.
+3 passes, 1424 bytes.
 
  > Building Unix utility echo...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 965 bytes.
+3 passes, 1079 bytes.
 
  > Building Unix utility file...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-5 passes, 2575 bytes.
+4 passes, 2691 bytes.
 
  > Building Unix utility fnt...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1540 bytes.
+3 passes, 1601 bytes.
 
  > Building Unix utility free...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1185 bytes.
+3 passes, 1444 bytes.
 
  > Building Unix utility getty...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1289 bytes.
+3 passes, 1388 bytes.
 
  > Building Unix utility hash...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 5122 bytes.
+5 passes, 6061 bytes.
 
  > Building Unix utility hostname...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1567 bytes.
+3 passes, 1673 bytes.
 
  > Building Unix utility init...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
@@ -184,7 +184,7 @@ flat assembler  version 1.73.34  (16384 kilobytes memory)
 
  > Building Unix utility kill...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1086 bytes.
+3 passes, 1175 bytes.
 
  > Building Unix utility launcher...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
@@ -192,79 +192,87 @@ flat assembler  version 1.73.34  (16384 kilobytes memory)
 
  > Building Unix utility login...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 4936 bytes.
+5 passes, 5857 bytes.
 
  > Building Unix utility logind...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 4353 bytes.
+3 passes, 4487 bytes.
 
  > Building Unix utility ls...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-5 passes, 2532 bytes.
+5 passes, 2837 bytes.
 
  > Building Unix utility lshapp...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2090 bytes.
+3 passes, 2214 bytes.
 
  > Building Unix utility lshmod...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1990 bytes.
+3 passes, 2129 bytes.
 
  > Building Unix utility man...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2329 bytes.
+3 passes, 2842 bytes.
 
  > Building Unix utility mkdir...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1349 bytes.
+3 passes, 1434 bytes.
 
  > Building Unix utility mount...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2956 bytes.
+3 passes, 2994 bytes.
 
  > Building Unix utility mv...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1413 bytes.
+3 passes, 1502 bytes.
 
  > Building Unix utility passwd...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 4577 bytes.
+5 passes, 5444 bytes.
 
  > Building Unix utility protect...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-4 passes, 2596 bytes.
+4 passes, 2677 bytes.
 
  > Building Unix utility ps...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2725 bytes.
+3 passes, 3011 bytes.
+
+ > Building Unix utility raava...
+flat assembler  version 1.73.34  (16384 kilobytes memory)
+5 passes, 9752 bytes.
 
  > Building Unix utility rm...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1516 bytes.
+4 passes, 1784 bytes.
 
  > Building Unix utility rmdir...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1327 bytes.
+3 passes, 1412 bytes.
+
+ > Building Unix utility script...
+flat assembler  version 1.73.34  (16384 kilobytes memory)
+3 passes, 3668 bytes.
 
  > Building Unix utility sh...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 7446 bytes.
+5 passes, 8389 bytes.
 
  > Building Unix utility shutdown...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2836 bytes.
+3 passes, 2921 bytes.
 
  > Building Unix utility su...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 4146 bytes.
+5 passes, 5041 bytes.
 
  > Building Unix utility sudo...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 4167 bytes.
+3 passes, 4260 bytes.
 
  > Building Unix utility syslogd...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1004 bytes.
+3 passes, 1105 bytes.
 
  > Building Unix utility testa...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
@@ -276,27 +284,27 @@ flat assembler  version 1.73.34  (16384 kilobytes memory)
 
  > Building Unix utility top...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2601 bytes.
+3 passes, 2947 bytes.
 
  > Building Unix utility touch...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1347 bytes.
+3 passes, 1436 bytes.
 
  > Building Unix utility umount...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1969 bytes.
+3 passes, 2050 bytes.
 
  > Building Unix utility uname...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-5 passes, 2428 bytes.
+4 passes, 2540 bytes.
 
  > Building Unix utility vt...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1193 bytes.
+3 passes, 1286 bytes.
 
  > Building Unix utility whoami...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 3685 bytes.
+3 passes, 3874 bytes.
 
  > Building Unix utility workera...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
@@ -316,47 +324,47 @@ Building Hexagonix-Andromeda applications... {
 
  > Building Andromeda application ash...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 6164 bytes.
+5 passes, 7076 bytes.
 
  > Building Andromeda application calc...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2146 bytes.
+5 passes, 3206 bytes.
 
  > Building Andromeda application config...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-4 passes, 16647 bytes.
+5 passes, 17354 bytes.
 
  > Building Andromeda application dossh...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 6849 bytes.
+5 passes, 7624 bytes.
 
  > Building Andromeda application gfont...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 2198 bytes.
+5 passes, 3173 bytes.
 
  > Building Andromeda application oobe...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 5762 bytes.
+3 passes, 5990 bytes.
 
  > Building Andromeda application piano...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2188 bytes.
+3 passes, 2205 bytes.
 
  > Building Andromeda application pico...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-4 passes, 5040 bytes.
+5 passes, 6031 bytes.
 
  > Building Andromeda application power...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-2 passes, 1304 bytes.
+3 passes, 1483 bytes.
 
  > Building Andromeda application serial...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2220 bytes.
+5 passes, 3206 bytes.
 
  > Building Andromeda application studio...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-4 passes, 8310 bytes.
+5 passes, 9261 bytes.
 
 } Hexagonix-Andromeda applications built successfully.
 
@@ -436,7 +444,7 @@ image for transfer to physical disk.
 
 ----------------------------------------------------------------------
 
-End date/time of this log: seg. 12 out 2026 13:58:54 -03
+End date/time of this log: qua. 25 nov 2026 20:29:15 -03
 
 ----------------------------------------------------------------------
 
