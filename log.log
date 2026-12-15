@@ -15,7 +15,7 @@ build, as well as errors found in the process.
 
 hx version: 15.6.0
 
-Build id: a9527738-ba3d-477d-9645-2dc8c939701c
+Build id: df11aa84-2a6b-492a-80ab-5e94079fa70f
 
 Information about the current build of Hexagonix:
  > Build type: Development build
@@ -38,14 +38,14 @@ Information about the current build of Hexagonix:
  > Remote host: https://github.com/hexagonix
 
 Information about the current build environment:
- > Date and time of this report (build time): qua. 25 nov 2026 20:29:06 -03
+ > Date and time of this report (build time): ter. 15 dez 2026 14:07:37 -03
  > User logged in: root
- > Operating system version: Linux 7.0.0-44-generic x86_64 desconhecido desconhecido
+ > Operating system version: Linux 7.0.0-48-generic x86_64 desconhecido desconhecido
  > fasm version: flat assembler  version 1.73.34
  > GNU bash version: GNU bash, versão 5.3.9(1)-release (x86_64-pc-linux-gnu)
- > qemu version: QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)
+ > qemu version: QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.4)
  > VirtualBox version: 7.2.6_Ubuntur172322
- > vscode version: 1.147.0
+ > vscode version: 1.150.0
 
  > Build flags:
    > HBoot build flags: SOUND_THEME=Hexagonix
@@ -100,7 +100,7 @@ Starting Hexagon builder mod version 0.4...
 Building the Hexagon kernel... {
 
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-7 passes, 0.1 seconds, 54331 bytes.
+7 passes, 55332 bytes.
 
 } Hexagon kernel built successfully.
 
@@ -164,7 +164,7 @@ flat assembler  version 1.73.34  (16384 kilobytes memory)
 
  > Building Unix utility free...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 1444 bytes.
+3 passes, 1675 bytes.
 
  > Building Unix utility getty...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
@@ -230,13 +230,17 @@ flat assembler  version 1.73.34  (16384 kilobytes memory)
 flat assembler  version 1.73.34  (16384 kilobytes memory)
 5 passes, 5444 bytes.
 
+ > Building Unix utility procstat...
+flat assembler  version 1.73.34  (16384 kilobytes memory)
+3 passes, 2408 bytes.
+
  > Building Unix utility protect...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
 4 passes, 2677 bytes.
 
  > Building Unix utility ps...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 3011 bytes.
+3 passes, 3207 bytes.
 
  > Building Unix utility raava...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
@@ -284,7 +288,7 @@ flat assembler  version 1.73.34  (16384 kilobytes memory)
 
  > Building Unix utility top...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
-3 passes, 2947 bytes.
+3 passes, 4264 bytes.
 
  > Building Unix utility touch...
 flat assembler  version 1.73.34  (16384 kilobytes memory)
@@ -444,7 +448,7 @@ image for transfer to physical disk.
 
 ----------------------------------------------------------------------
 
-End date/time of this log: qua. 25 nov 2026 20:29:15 -03
+End date/time of this log: ter. 15 dez 2026 14:07:41 -03
 
 ----------------------------------------------------------------------
 
